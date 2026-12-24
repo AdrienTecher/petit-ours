@@ -1,0 +1,1 @@
+export function compile_engine(url) { return WebAssembly.compileStreaming(fetch(url)); }
